@@ -5,15 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>@three-ws/sign-language: American Sign Language for 3D avatars</title>
 <meta name="description" content="American Sign Language for 3D avatars. Compile text into one continuous signed animation clip: known words sign from a lexicon of anatomically described signs, everything else fingerspells, with contact solving and non-manual facial markers. Zero runtime dependencies.">
-<link rel="canonical" href="https://nirholas.github.io/three-ws-sign-language/">
+<link rel="canonical" href="https://threews.github.io/three-ws-sign-language/">
 <meta property="og:type" content="website">
 <meta property="og:title" content="@three-ws/sign-language">
 <meta property="og:description" content="American Sign Language for 3D avatars. Compile text into one continuous signed animation clip: known words sign from a lexicon of anatomically described signs, everything else fingerspells, with contact solving and non-manual facial markers. Zero runtime dependencies.">
-<meta property="og:url" content="https://nirholas.github.io/three-ws-sign-language/">
-<meta property="og:image" content="https://nirholas.github.io/three-ws-sign-language/og.png">
+<meta property="og:url" content="https://threews.github.io/three-ws-sign-language/">
+<meta property="og:image" content="https://threews.github.io/three-ws-sign-language/og.png">
 <meta name="twitter:card" content="summary_large_image">
-<link rel="alternate" type="text/plain" href="https://nirholas.github.io/three-ws-sign-language/llms.txt" title="llms.txt">
-<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareSourceCode","name":"@three-ws/sign-language","description":"American Sign Language for 3D avatars. Compile text into one continuous signed animation clip: known words sign from a lexicon of anatomically described signs, everything else fingerspells, with contact solving and non-manual facial markers. Zero runtime dependencies.","codeRepository":"https://github.com/nirholas/three-ws-sign-language","url":"https://nirholas.github.io/three-ws-sign-language/","programmingLanguage":"JavaScript","license":"https://spdx.org/licenses/Apache-2.0","version":"0.1.1","runtimePlatform":"Node.js","isPartOf":{"@type":"WebSite","name":"three.ws","url":"https://three.ws"}}</script>
+<link rel="alternate" type="text/plain" href="https://threews.github.io/three-ws-sign-language/llms.txt" title="llms.txt">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"SoftwareSourceCode","name":"@three-ws/sign-language","description":"American Sign Language for 3D avatars. Compile text into one continuous signed animation clip: known words sign from a lexicon of anatomically described signs, everything else fingerspells, with contact solving and non-manual facial markers. Zero runtime dependencies.","codeRepository":"https://github.com/threews/three-ws-sign-language","url":"https://threews.github.io/three-ws-sign-language/","programmingLanguage":"JavaScript","license":"https://spdx.org/licenses/Apache-2.0","version":"0.1.1","runtimePlatform":"Node.js","isPartOf":{"@type":"WebSite","name":"three.ws","url":"https://three.ws"}}</script>
 <style>
 :root{--bg:#fff;--fg:#0f172a;--mut:#475569;--line:#e2e8f0;--code:#f1f5f9;--acc:#6d28d9}
 @media (prefers-color-scheme:dark){:root{--bg:#0b1020;--fg:#e2e8f0;--mut:#94a3b8;--line:#1e293b;--code:#111a33;--acc:#a78bfa}}
@@ -26,14 +26,14 @@ table{border-collapse:collapse;display:block;overflow:auto}th,td{border:1px soli
 </style>
 </head>
 <body>
-<header><nav class="bar" aria-label="Project"><b>@three-ws/sign-language</b><a href="https://github.com/nirholas/three-ws-sign-language">GitHub</a><a href="https://www.npmjs.com/package/@three-ws/sign-language">npm</a><a href="llms.txt">llms.txt</a><a href="https://three.ws">three.ws</a></nav></header>
+<header><nav class="bar" aria-label="Project"><b>@three-ws/sign-language</b><a href="https://github.com/threews/three-ws-sign-language">GitHub</a><a href="https://www.npmjs.com/package/@three-ws/sign-language">npm</a><a href="llms.txt">llms.txt</a><a href="https://three.ws">three.ws</a></nav></header>
 <main>
 <h1>@three-ws/sign-language</h1>
 <p><a href="https://www.npmjs.com/package/@three-ws/sign-language"><img src="https://img.shields.io/npm/v/%40three-ws%2Fsign-language?color=cb3837&logo=npm" alt="npm"></a>
 <a href="LICENSE"><img src="https://img.shields.io/badge/license-Apache--2.0-blue" alt="license"></a>
 <a href="package.json"><img src="https://img.shields.io/node/v/%40three-ws%2Fsign-language?color=339933&logo=node.js" alt="node"></a>
 <a href="package.json"><img src="https://img.shields.io/badge/runtime%20deps-0-brightgreen" alt="zero deps"></a>
-<a href="https://nirholas.github.io/three-ws-sign-language/"><img src="https://img.shields.io/badge/docs-site-7c3aed" alt="docs"></a>
+<a href="https://threews.github.io/three-ws-sign-language/"><img src="https://img.shields.io/badge/docs-site-7c3aed" alt="docs"></a>
 <a href="https://three.ws"><img src="https://img.shields.io/badge/part%20of-three.ws-111" alt="part of three.ws"></a></p>
 <p>American Sign Language for 3D avatars. Compile text into one continuous signed animation clip: words the lexicon knows are signed from anatomical descriptions (handshape, place on the body, movement), everything else fingerspells with the manual alphabet, and non-manual facial markers ride along. Zero runtime dependencies: no three.js, no DOM, no network. The same module runs in a browser, in Node, and in a test runner.</p>
 <p>This package is the published build of the engine that powers <a href="https://three.ws/sign-language">three.ws/sign-language</a> and the <code>/docs/sign-language</code> feature. Clips come out as the same clip-JSON document the three.ws animation library serves, so they retarget onto any humanoid rig with finger bones.</p>
@@ -113,7 +113,7 @@ const parsed = AnimationClip.parse(clip);
 const mixer = new AnimationMixer(avatarRoot);
 mixer.clipAction(parsed).play();
 </code></pre>
-<p>Track names target the canonical Avaturn-style bone set (<code>Hips</code>, <code>RightHand</code>, <code>RightHandIndex1</code>, ...). A rig with different bone names retargets through the three.ws pipeline (<code>src/glb-canonicalize.js</code> + <code>src/animation-retarget.js</code> in the <a href="https://github.com/nirholas/three.ws">monorepo</a>), which maps Mixamo, VRM, Daz, MakeHuman and other conventions automatically.</p>
+<p>Track names target the canonical Avaturn-style bone set (<code>Hips</code>, <code>RightHand</code>, <code>RightHandIndex1</code>, ...). A rig with different bone names retargets through the three.ws pipeline (<code>src/glb-canonicalize.js</code> + <code>src/animation-retarget.js</code> in the <a href="https://github.com/threews/three.ws">monorepo</a>), which maps Mixamo, VRM, Daz, MakeHuman and other conventions automatically.</p>
 <h2>What this is, and what it is not</h2>
 <p>Read this before shipping it to users.</p>
 <p>This renders <strong>English word order using an ASL lexicon and the manual alphabet</strong>. It does not produce ASL grammar, which has its own syntax, topic-comment structure, spatial reference, and classifier system. A fluent signer will recognise the vocabulary and read the sentence; they will also recognise that it is not native ASL. That is a deliberate, honest limit of a text-driven renderer, not a bug to file.</p>
@@ -140,7 +140,7 @@ npm run example  # compile &quot;happy to meet you&quot; to example/utterance.cl
 <li>License: <a href="LICENSE">LICENSE</a></li>
 </ul>
 <hr>
-<p>Part of <a href="https://three.ws">three.ws</a>, the open-source platform for 3D AI agents. This repository is exported from the <a href="https://github.com/nirholas/three.ws/tree/main/packages/sign-language">monorepo</a>, which is the source of truth: open issues here, and send larger changes there.</p>
+<p>Part of <a href="https://three.ws">three.ws</a>, the open-source platform for 3D AI agents. This repository is exported from the <a href="https://github.com/threews/three.ws/tree/main/packages/sign-language">monorepo</a>, which is the source of truth: open issues here, and send larger changes there.</p>
 
 </main>
 </body>

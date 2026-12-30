@@ -24,4 +24,4 @@ Full API reference: [README.md](README.md). Machine-readable summary: [llms.txt]
 
 ## Source of truth
 
-This repository is exported from https://github.com/nirholas/three.ws/tree/main/packages/sign-language. Bug reports belong here; larger changes should be proposed against the monorepo path.
+This repository is exported from https://github.com/threews/three.ws/tree/main/packages/sign-language. Bug reports belong here; larger changes should be proposed against the monorepo path.

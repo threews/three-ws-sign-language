@@ -7,6 +7,6 @@ Thanks for helping. Small, focused pull requests are merged fastest.
 3. Run `npm test`. It must pass.
 4. Open a pull request that says what changed and why.
 
-Larger features are developed in the monorepo at https://github.com/nirholas/three.ws/tree/main/packages/sign-language. Open an issue here first so the change can be placed in the right tree.
+Larger features are developed in the monorepo at https://github.com/threews/three.ws/tree/main/packages/sign-language. Open an issue here first so the change can be placed in the right tree.
 
 Look for issues labelled `good first issue` if you want a place to start.

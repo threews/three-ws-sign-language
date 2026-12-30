@@ -28,13 +28,13 @@
 	],
 	"author": "three.ws <support@three.ws> (https://three.ws)",
 	"license": "Apache-2.0",
-	"homepage": "https://nirholas.github.io/three-ws-sign-language/",
+	"homepage": "https://threews.github.io/three-ws-sign-language/",
 	"repository": {
 		"type": "git",
-		"url": "git+https://github.com/nirholas/three-ws-sign-language.git"
+		"url": "git+https://github.com/threews/three-ws-sign-language.git"
 	},
 	"bugs": {
-		"url": "https://github.com/nirholas/three-ws-sign-language/issues"
+		"url": "https://github.com/threews/three-ws-sign-language/issues"
 	},
 	"type": "module",
 	"main": "./dist/index.mjs",

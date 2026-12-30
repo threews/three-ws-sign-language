@@ -4,7 +4,7 @@
 ![license](LICENSE)
 ![node](package.json)
 ![zero deps](package.json)
-![docs](https://nirholas.github.io/three-ws-sign-language/)
+![docs](https://threews.github.io/three-ws-sign-language/)
 ![part of three.ws](https://three.ws)
 
 American Sign Language for 3D avatars. Compile text into one continuous signed animation clip: words the lexicon knows are signed from anatomical descriptions (handshape, place on the body, movement), everything else fingerspells with the manual alphabet, and non-manual facial markers ride along. Zero runtime dependencies: no three.js, no DOM, no network. The same module runs in a browser, in Node, and in a test runner.

@@ -5,7 +5,7 @@ abstract: "American Sign Language for 3D avatars. Compile text into one continuo
 type: software
 authors:
   - name: three.ws contributors
-repository-code: "https://github.com/nirholas/three-ws-sign-language"
-url: "https://nirholas.github.io/three-ws-sign-language/"
+repository-code: "https://github.com/threews/three-ws-sign-language"
+url: "https://threews.github.io/three-ws-sign-language/"
 license: Apache-2.0
 version: 0.1.1

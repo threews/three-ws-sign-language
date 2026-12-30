@@ -4,7 +4,7 @@
 [![license](https://img.shields.io/badge/license-Apache--2.0-blue)](LICENSE)
 [![node](https://img.shields.io/node/v/%40three-ws%2Fsign-language?color=339933&logo=node.js)](package.json)
 [![zero deps](https://img.shields.io/badge/runtime%20deps-0-brightgreen)](package.json)
-[![docs](https://img.shields.io/badge/docs-site-7c3aed)](https://nirholas.github.io/three-ws-sign-language/)
+[![docs](https://img.shields.io/badge/docs-site-7c3aed)](https://threews.github.io/three-ws-sign-language/)
 [![part of three.ws](https://img.shields.io/badge/part%20of-three.ws-111)](https://three.ws)
 
 American Sign Language for 3D avatars. Compile text into one continuous signed animation clip: words the lexicon knows are signed from anatomical descriptions (handshape, place on the body, movement), everything else fingerspells with the manual alphabet, and non-manual facial markers ride along. Zero runtime dependencies: no three.js, no DOM, no network. The same module runs in a browser, in Node, and in a test runner.
@@ -83,7 +83,7 @@ const mixer = new AnimationMixer(avatarRoot);
 mixer.clipAction(parsed).play();
 ```
 
-Track names target the canonical Avaturn-style bone set (`Hips`, `RightHand`, `RightHandIndex1`, ...). A rig with different bone names retargets through the three.ws pipeline (`src/glb-canonicalize.js` + `src/animation-retarget.js` in the [monorepo](https://github.com/nirholas/three.ws)), which maps Mixamo, VRM, Daz, MakeHuman and other conventions automatically.
+Track names target the canonical Avaturn-style bone set (`Hips`, `RightHand`, `RightHandIndex1`, ...). A rig with different bone names retargets through the three.ws pipeline (`src/glb-canonicalize.js` + `src/animation-retarget.js` in the [monorepo](https://github.com/threews/three.ws)), which maps Mixamo, VRM, Daz, MakeHuman and other conventions automatically.
 
 ## What this is, and what it is not
 
@@ -121,31 +121,31 @@ Deep engine coverage lives in the monorepo suite (`tests/sign-rig`, `sign-clip`,
 
 ---
 
-Part of [three.ws](https://three.ws), the open-source platform for 3D AI agents. This repository is exported from the [monorepo](https://github.com/nirholas/three.ws/tree/main/packages/sign-language), which is the source of truth: open issues here, and send larger changes there.
+Part of [three.ws](https://three.ws), the open-source platform for 3D AI agents. This repository is exported from the [monorepo](https://github.com/threews/three.ws/tree/main/packages/sign-language), which is the source of truth: open issues here, and send larger changes there.
 
 <!-- three.ws:growth -->
 ## Support the project
 
-If three-ws-sign-language saves you time, **[star it on GitHub](https://github.com/nirholas/three-ws-sign-language)**. Stars are how other developers and AI agents find the repositories worth trusting, and they cost you one click.
+If three-ws-sign-language saves you time, **[star it on GitHub](https://github.com/threews/three-ws-sign-language)**. Stars are how other developers and AI agents find the repositories worth trusting, and they cost you one click.
 
-Know someone who would use it? [Post on X](https://twitter.com/intent/tweet?text=three-ws-sign-language%3A%20American%20Sign%20Language%20for%203D%20avatars&url=https%3A%2F%2Fgithub.com%2Fnirholas%2Fthree-ws-sign-language) · [Share on Bluesky](https://bsky.app/intent/compose?text=three-ws-sign-language%3A%20American%20Sign%20Language%20for%203D%20avatars%20https%3A%2F%2Fgithub.com%2Fnirholas%2Fthree-ws-sign-language) · [Share on LinkedIn](https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fgithub.com%2Fnirholas%2Fthree-ws-sign-language) · [Submit to Hacker News](https://news.ycombinator.com/submitlink?u=https%3A%2F%2Fgithub.com%2Fnirholas%2Fthree-ws-sign-language&t=three-ws-sign-language%3A%20American%20Sign%20Language%20for%203D%20avatars) · [Share on Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Fgithub.com%2Fnirholas%2Fthree-ws-sign-language&title=three-ws-sign-language%3A%20American%20Sign%20Language%20for%203D%20avatars)
+Know someone who would use it? [Post on X](https://twitter.com/intent/tweet?text=three-ws-sign-language%3A%20American%20Sign%20Language%20for%203D%20avatars&url=https%3A%2F%2Fgithub.com%2Fthreews%2Fthree-ws-sign-language) · [Share on Bluesky](https://bsky.app/intent/compose?text=three-ws-sign-language%3A%20American%20Sign%20Language%20for%203D%20avatars%20https%3A%2F%2Fgithub.com%2Fthreews%2Fthree-ws-sign-language) · [Share on LinkedIn](https://www.linkedin.com/sharing/share-offsite/?url=https%3A%2F%2Fgithub.com%2Fthreews%2Fthree-ws-sign-language) · [Submit to Hacker News](https://news.ycombinator.com/submitlink?u=https%3A%2F%2Fgithub.com%2Fthreews%2Fthree-ws-sign-language&t=three-ws-sign-language%3A%20American%20Sign%20Language%20for%203D%20avatars) · [Share on Reddit](https://www.reddit.com/submit?url=https%3A%2F%2Fgithub.com%2Fthreews%2Fthree-ws-sign-language&title=three-ws-sign-language%3A%20American%20Sign%20Language%20for%203D%20avatars)
 
 ## Built for AI agents too
 
-Coding agents and LLM tooling can read this repo directly: [AGENTS.md](./AGENTS.md), [llms.txt](./llms.txt), [llms-full.txt](./llms-full.txt). Point an agent at `https://github.com/nirholas/three-ws-sign-language` and it has the context it needs.
+Coding agents and LLM tooling can read this repo directly: [AGENTS.md](./AGENTS.md), [llms.txt](./llms.txt), [llms-full.txt](./llms-full.txt). Point an agent at `https://github.com/threews/three-ws-sign-language` and it has the context it needs.
 
 ## More from the same author
 
-- [All repositories by nirholas](https://github.com/nirholas/nirholas#readme): the full catalog, grouped by topic
+- [All three.ws repositories](https://github.com/threews): the full catalog, grouped by topic
 - [three.ws](https://three.ws): the platform for 3D AI agents with Solana wallets, a skill marketplace and x402 payments
-- Questions or ideas: [open an issue](https://github.com/nirholas/three-ws-sign-language/issues) or [start a discussion](https://github.com/nirholas/three-ws-sign-language/discussions)
+- Questions or ideas: [open an issue](https://github.com/threews/three-ws-sign-language/issues) or [start a discussion](https://github.com/threews/three-ws-sign-language/discussions)
 
 ## Contributors
 
-[![Contributors](https://contrib.rocks/image?repo=nirholas/three-ws-sign-language)](https://github.com/nirholas/three-ws-sign-language/graphs/contributors)
+[![Contributors](https://contrib.rocks/image?repo=threews/three-ws-sign-language)](https://github.com/threews/three-ws-sign-language/graphs/contributors)
 
 ## Star history
 
-[![Star History Chart](https://api.star-history.com/svg?repos=nirholas/three-ws-sign-language&type=Date)](https://www.star-history.com/#nirholas/three-ws-sign-language&Date)
+[![Star History Chart](https://api.star-history.com/svg?repos=threews/three-ws-sign-language&type=Date)](https://www.star-history.com/#threews/three-ws-sign-language&Date)
 
 <!-- /three.ws:growth -->
